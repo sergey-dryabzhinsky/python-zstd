@@ -256,12 +256,16 @@ You need module setuptools <72 to run tests:
    >>> $ git clone https://github.com/sergey-dryabzhinsky/python-zstd
    >>> $ git submodule update --init
    >>> $ apt-get install python-dev python3-dev python-setuptools python3-setuptools
+   # or
+   >>> $ zypper install python3-devel python3-setuptools
    >>> $ python setup.py build_ext clean
    >>> $ python3 setup.py build_ext clean
 
 And you need to install `libzstd` developer files at least version *1.4.0*:
 
     >>> $ dnf install -y libzstd-devel
+    # or
+    >>> $ zypper install -y libzstd-devel
     # or
     >>> $ apt install -y libzstd-dev
     # or
