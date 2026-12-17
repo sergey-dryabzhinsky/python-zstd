@@ -112,7 +112,7 @@ jobs:
               linux: i686 x86_64 aarch64
               macos: x86_64 arm64
           - build: cp312-*
-            version: v2
+            version: v3
             code: CPython3.12
             manylinux: manylinux_2_28
             musllinux: musllinux_1_2
@@ -120,7 +120,7 @@ jobs:
               linux: x86_64 aarch64
               macos: x86_64 arm64
           - build: cp313-*
-            version: v2
+            version: v3
             code: CPython3.13
             manylinux: manylinux_2_28
             musllinux: musllinux_1_2
