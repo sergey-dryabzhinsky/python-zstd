@@ -112,20 +112,20 @@ jobs:
               linux: i686 x86_64 aarch64
               macos: x86_64 arm64
           - build: cp312-*
-            version: v2
+            version: v3
             code: CPython3.12
             manylinux: manylinux_2_28
             musllinux: musllinux_1_2
             archs:
-              linux: x86_64 aarch64
+              linux: x86_64 aarch64 riscv64
               macos: x86_64 arm64
           - build: cp313-*
-            version: v2
+            version: v3
             code: CPython3.13
             manylinux: manylinux_2_28
             musllinux: musllinux_1_2
             archs:
-              linux: x86_64 aarch64
+              linux: x86_64 aarch64 riscv64
               macos: x86_64 arm64
           - build: cp314-*
             version: v3
@@ -133,7 +133,7 @@ jobs:
             manylinux: manylinux_2_28
             musllinux: musllinux_1_2
             archs:
-              linux: x86_64 aarch64
+              linux: x86_64 aarch64 riscv64
               macos: x86_64 arm64
           - build: pp27-*
             version: v1
@@ -272,7 +272,7 @@ jobs:
         if: matrix.os.matrix == 'linux'
         uses: docker/setup-qemu-action@v1
         with:
-          platforms: 'arm64'
+          platforms: 'arm64,riscv64'
 
       - name: Build source distribution with Ubuntu
         if: matrix.os.matrix == 'linux'
